@@ -4,5 +4,6 @@ $(document).ready(function(){
         var item = $('<li>');
         item.html('<input type="checkbox"> -' + task);
         $('#todo-list').append(item);
+        $('input').val('');
      });
 });
